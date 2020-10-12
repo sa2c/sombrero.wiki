@@ -1,6 +1,6 @@
 # SOMBRERO Benchmark_ITT for DiRAC-3 Extreme Scaling
 
-SOMBRERO is a portable CPU-only parallel benchmark. 
+SOMBRERO is a portable CPU-only parallel benchmark. SOMBRERO is written in ISO-C99 using the MPI standard for tread communication. Therefore, it is broadly portable across compilers and MPI implementations. 
 
 Instructions for compiling and running SOMBRERO are available at
 
