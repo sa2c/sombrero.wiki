@@ -27,4 +27,5 @@ Vendors are requested to include the outputs sombrero_sn.out and sombrero_64n.ou
 In addition, vendors should include with their submission:
 
 (1)	A gzipped tar file with their executable containing sources and executables runnable on the test system as potentially delivered, without further reconfiguration. The easiest option would be to provide a gzipped tar file of the top sombrero/ directory as obtained from the repository.
+
 (2)	Separately, the file Make/MkFlags as used to generate the executable that produced the submission information.
