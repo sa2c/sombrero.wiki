@@ -22,13 +22,18 @@ Vendors are requested to execute the following two runs:
 ./sombrero.sh -n Np -s medium > sombrero_sn.out
 ```
 
+This command will run calculations on a 4-dimensional grid of size 64 x 48^3 and capture the output in the file sombrero_sn.out. 
+
 (2)	64-node parallel run:
 
 ```
 ./sombrero.sh -n Np -s large > sombrero_64n.out
 ```
+This command will run calculations on a 4-dimensional grid of size 96 x 64^3 and capture the output in the file sombrero_sn.out. 
 
-Np should be adjusted to match the number of total parallel tasks for each job. Optimal values of Np are of the form 2^n or 3x2^m. Should the number of cores in the socket suggest a different Np, this is still supported. Alternatively, it is possible to maximally under-populate each node with one of the optimal patterns. E.g., for a 28-core processor, a convenient solution is to set the number of tasks per socket to 24 = 3x2^3.   
+Np should be adjusted to match the number of total parallel tasks for each job. Optimal values of Np are of the form 2^n or 3x2^m. For these choices, the programme automatically matches the global size of the problem to the grid of processors, loading the balance of the local problem size across sockets, and no manual adjustments should be needed.
+
+Should the number of cores in the socket suggest a different Np, this is still supported. Alternatively, it is possible to maximally under-populate each node with one of the optimal patterns. E.g., for a 28-core processor, a convenient solution is to set the number of tasks per socket to 24 = 3x2^3. Also in these cases, the best choice of load balance is automatically implemented; however, for best results vendors may want to ensure that if the sockets are under-populated, treads are balanced within the node. The practical execution of this operation depends on the MPI implementation.  
 
 Vendors are requested to include the outputs sombrero_sn.out and sombrero_64n.out with their submission.   
 
