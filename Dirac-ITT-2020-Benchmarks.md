@@ -19,17 +19,17 @@ Vendors are requested to execute the following two runs:
 (1)	Single-node parallel run:
 
 ```
-./sombrero.sh -n Np -s medium > sombrero_sn.out
+./sombrero.sh -n Np -s small > sombrero_sn.out
 ```
 
-This command will run calculations on a 4-dimensional grid of size 64 x 48^3 and capture the output in the file sombrero_sn.out. 
+This command will run calculations on a 4-dimensional grid of size 32 x 24^3 and capture the output in the file sombrero_sn.out. 
 
 (2)	64-node parallel run:
 
 ```
-./sombrero.sh -n Np -s large > sombrero_64n.out
+./sombrero.sh -n Np -s medium > sombrero_64n.out
 ```
-This command will run calculations on a 4-dimensional grid of size 96 x 64^3 and capture the output in the file sombrero_64.out. 
+This command will run calculations on a 4-dimensional grid of size 64 x 48^3 and capture the output in the file sombrero_64.out. 
 
 Np should be adjusted to match the number of total parallel tasks for each job. Optimal values of Np are of the form 2^n or 3x2^m. For these choices, the programme automatically matches the global size of the problem to the grid of processors, loading the balance of the local problem size across sockets, and no manual adjustments should be needed.
 
