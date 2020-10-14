@@ -36,7 +36,7 @@ Np should be adjusted to match the number of total parallel tasks for each job. 
 Should the number of cores in the socket suggest a different Np, this is still supported, by instead specifying the option
 
 ```
--p ${T}x${X}x${Y}x{Z}
+-p ${T}x${X}x${Y}x${Z}
 ```
 where the variables T, X, Y, Z are the parallelisations of the four dimensions of the problem, and their product is equal to the total number of ranks. For instance, to run the sombrero medium job with Np=2560=40x64, the following command:
 
